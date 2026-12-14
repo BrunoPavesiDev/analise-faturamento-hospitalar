@@ -1,0 +1,17 @@
+
+# Ambiente virtual Python
+.venv/
+
+# Credenciais e variáveis de ambiente
+.env
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações locais do VS Code
+.vscode/
+
+# Arquivos temporários
+*.tmp
+*.log
